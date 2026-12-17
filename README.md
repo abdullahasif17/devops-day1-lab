@@ -1,2 +1,4 @@
-# devops-day1-lab
-Day 1 DevOps Practice
+#Release Checklist
+- Review
+- Test
+- Approve
